@@ -1,0 +1,5 @@
+command_id: 6A9.689.22D753|fc=1
+test_cases:
+- expected_values:
+    508_NUM_SHIFT_SOLENOID_ACTIVATIONS_SC3: 3851
+  response: 6890762D75300000F0B

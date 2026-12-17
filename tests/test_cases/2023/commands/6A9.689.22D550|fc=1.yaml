@@ -1,0 +1,8 @@
+command_id: 6A9.689.22D550|fc=1
+test_cases:
+- expected_values:
+    508_AUTOMATIC_ATF_T: 36
+  response: 6890462D5504C
+- expected_values:
+    508_AUTOMATIC_ATF_T: 53
+  response: 6890462D5505D

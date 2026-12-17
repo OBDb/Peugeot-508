@@ -1,0 +1,14 @@
+command_id: 6A9.689.22D651|fc=1
+test_cases:
+- expected_values:
+    508_AUTOMATIC_TRANS_INPUT_SHFT_MODE: 1436
+  response: 6890562D65102CE
+- expected_values:
+    508_AUTOMATIC_TRANS_INPUT_SHFT_MODE: 1566
+  response: 6890562D651030F
+- expected_values:
+    508_AUTOMATIC_TRANS_INPUT_SHFT_MODE: 2032
+  response: 6890562D65103F8
+- expected_values:
+    508_AUTOMATIC_TRANS_INPUT_SHFT_MODE: 2632
+  response: 6890562D6510524

@@ -1,0 +1,14 @@
+command_id: 6A8.688.22D421|fc=1
+test_cases:
+- expected_values:
+    508_AC_P: 7.52
+  response: 6880562D4211D60
+- expected_values:
+    508_AC_P: 7.682
+  response: 6880562D4211E02
+- expected_values:
+    508_AC_P: 8.171
+  response: 6880562D4211FEB
+- expected_values:
+    508_AC_P: 8.605
+  response: 6880562D421219D

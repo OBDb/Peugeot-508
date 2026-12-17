@@ -1,0 +1,14 @@
+command_id: 6A8.688.22D4E3|fc=1
+test_cases:
+- expected_values:
+    508_TQ_CORRESPONDING: 78
+  response: 6880562D4E304E0
+- expected_values:
+    508_TQ_CORRESPONDING: 111.75
+  response: 6880562D4E306FC
+- expected_values:
+    508_TQ_CORRESPONDING: 129.25
+  response: 6880562D4E30814
+- expected_values:
+    508_TQ_CORRESPONDING: -17.875
+  response: 6880562D4E3FEE2

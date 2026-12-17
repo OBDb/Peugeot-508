@@ -1,0 +1,17 @@
+command_id: 6A8.688.22D435|fc=1
+test_cases:
+- expected_values:
+    508_COMPUTER_T: 13
+  response: 6880562D435000D
+- expected_values:
+    508_COMPUTER_T: 14
+  response: 6880562D435000E
+- expected_values:
+    508_COMPUTER_T: 15
+  response: 6880562D435000F
+- expected_values:
+    508_COMPUTER_T: 16
+  response: 6880562D4350010
+- expected_values:
+    508_COMPUTER_T: 17
+  response: 6880562D4350011

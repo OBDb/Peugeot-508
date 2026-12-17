@@ -1,0 +1,14 @@
+command_id: 6A8.688.22D4EC|fc=1
+test_cases:
+- expected_values:
+    508_APPROXIMATE_POS: 9.64844
+  response: 6880562D4EC04D3
+- expected_values:
+    508_APPROXIMATE_POS: 16.0625
+  response: 6880562D4EC0808
+- expected_values:
+    508_APPROXIMATE_POS: 33.82031
+  response: 6880562D4EC10E9
+- expected_values:
+    508_APPROXIMATE_POS: 84.08594
+  response: 6880562D4EC2A0B

@@ -1,0 +1,14 @@
+command_id: 6A8.688.22D4EA|fc=1
+test_cases:
+- expected_values:
+    508_TURBOCHARGER_POS: 10.37
+  response: 6880562D4EA040D
+- expected_values:
+    508_TURBOCHARGER_POS: 28.27
+  response: 6880562D4EA0B0B
+- expected_values:
+    508_TURBOCHARGER_POS: 32.76
+  response: 6880562D4EA0CCC
+- expected_values:
+    508_TURBOCHARGER_POS: 83.59
+  response: 6880562D4EA20A7

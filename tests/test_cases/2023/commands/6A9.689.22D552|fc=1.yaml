@@ -1,0 +1,20 @@
+command_id: 6A9.689.22D552|fc=1
+test_cases:
+- expected_values:
+    508_AAT_6A9: 3.5
+  response: 6890462D55257
+- expected_values:
+    508_AAT_6A9: 4
+  response: 6890462D55258
+- expected_values:
+    508_AAT_6A9: 4.5
+  response: 6890462D55259
+- expected_values:
+    508_AAT_6A9: 5
+  response: 6890462D5525A
+- expected_values:
+    508_AAT_6A9: 5.5
+  response: 6890462D5525B
+- expected_values:
+    508_AAT_6A9: 6
+  response: 6890462D5525C

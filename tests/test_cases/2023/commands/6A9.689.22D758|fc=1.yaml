@@ -1,0 +1,5 @@
+command_id: 6A9.689.22D758|fc=1
+test_cases:
+- expected_values:
+    508_NUM_ACTIVATIONS_P: 4278
+  response: 6890762D758000010B6

@@ -1,0 +1,11 @@
+command_id: 6A9.689.22D756|fc=1
+test_cases:
+- expected_values:
+    508_NUM_SHIFT_SOLENOID_OPERATED: 412953
+  response: 6890762D75600064D19
+- expected_values:
+    508_NUM_SHIFT_SOLENOID_OPERATED: 413176
+  response: 6890762D75600064DF8
+- expected_values:
+    508_NUM_SHIFT_SOLENOID_OPERATED: 413443
+  response: 6890762D75600064F03

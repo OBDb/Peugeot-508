@@ -1,0 +1,11 @@
+command_id: 6A8.688.22D491|fc=1
+test_cases:
+- expected_values:
+    508_ACCEL_PEDAL_POS_1: 0
+  response: 6880562D4910000
+- expected_values:
+    508_ACCEL_PEDAL_POS_1: 287.47556
+  response: 6880562D4915BFE
+- expected_values:
+    508_ACCEL_PEDAL_POS_1: 325.87888
+  response: 6880562D4916848

@@ -1,0 +1,14 @@
+command_id: 6A8.688.22D4CA|fc=1
+test_cases:
+- expected_values:
+    508_DATE: 4998690.1
+  response: 6880762D4CA02FABD55
+- expected_values:
+    508_DATE: 4998910.1
+  response: 6880762D4CA02FAC5ED
+- expected_values:
+    508_DATE: 4999095.1
+  response: 6880762D4CA02FACD27
+- expected_values:
+    508_DATE: 4999421.1
+  response: 6880762D4CA02FAD9E3

@@ -1,0 +1,23 @@
+command_id: 6A9.689.22D621|fc=1
+test_cases:
+- expected_values:
+    508_MEAS_CURRENT_P_C4: 80
+  response: 6890462D62108
+- expected_values:
+    508_MEAS_CURRENT_P_C4: 90
+  response: 6890462D62109
+- expected_values:
+    508_MEAS_CURRENT_P_C4: 100
+  response: 6890462D6210A
+- expected_values:
+    508_MEAS_CURRENT_P_C4: 110
+  response: 6890462D6210B
+- expected_values:
+    508_MEAS_CURRENT_P_C4: 180
+  response: 6890462D62112
+- expected_values:
+    508_MEAS_CURRENT_P_C4: 330
+  response: 6890462D62121
+- expected_values:
+    508_MEAS_CURRENT_P_C4: 370
+  response: 6890462D62125

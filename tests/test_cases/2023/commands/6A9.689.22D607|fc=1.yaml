@@ -1,0 +1,29 @@
+command_id: 6A9.689.22D607|fc=1
+test_cases:
+- expected_values:
+    508_MEAS_LINE_P: 390
+  response: 6890462D60727
+- expected_values:
+    508_MEAS_LINE_P: 400
+  response: 6890462D60728
+- expected_values:
+    508_MEAS_LINE_P: 410
+  response: 6890462D60729
+- expected_values:
+    508_MEAS_LINE_P: 430
+  response: 6890462D6072B
+- expected_values:
+    508_MEAS_LINE_P: 440
+  response: 6890462D6072C
+- expected_values:
+    508_MEAS_LINE_P: 450
+  response: 6890462D6072D
+- expected_values:
+    508_MEAS_LINE_P: 500
+  response: 6890462D60732
+- expected_values:
+    508_MEAS_LINE_P: 520
+  response: 6890462D60734
+- expected_values:
+    508_MEAS_LINE_P: 590
+  response: 6890462D6073B

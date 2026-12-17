@@ -1,0 +1,20 @@
+command_id: 6A9.689.22D75C|fc=1
+test_cases:
+- expected_values:
+    508_NUM_GEAR_ENGAGEMENTS_8: 5771
+  response: 6890762D75C0000168B
+- expected_values:
+    508_NUM_GEAR_ENGAGEMENTS_8: 5772
+  response: 6890762D75C0000168C
+- expected_values:
+    508_NUM_GEAR_ENGAGEMENTS_8: 5773
+  response: 6890762D75C0000168D
+- expected_values:
+    508_NUM_GEAR_ENGAGEMENTS_8: 5774
+  response: 6890762D75C0000168E
+- expected_values:
+    508_NUM_GEAR_ENGAGEMENTS_8: 5775
+  response: 6890762D75C0000168F
+- expected_values:
+    508_NUM_GEAR_ENGAGEMENTS_8: 5776
+  response: 6890762D75C00001690

@@ -1,0 +1,11 @@
+command_id: 6A8.688.22D753|fc=1
+test_cases:
+- expected_values:
+    508_DURING_GEN_LOAD: 5
+  response: 6880462D75305
+- expected_values:
+    508_DURING_GEN_LOAD: 6
+  response: 6880462D75306
+- expected_values:
+    508_DURING_GEN_LOAD: 7
+  response: 6880462D75307

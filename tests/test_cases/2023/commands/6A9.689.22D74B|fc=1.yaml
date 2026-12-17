@@ -1,0 +1,8 @@
+command_id: 6A9.689.22D74B|fc=1
+test_cases:
+- expected_values:
+    508_NUM_GEAR_ENGAGEMENTS_5: 23289
+  response: 6890762D74B00005AF9
+- expected_values:
+    508_NUM_GEAR_ENGAGEMENTS_5: 23290
+  response: 6890762D74B00005AFA

@@ -1,0 +1,5 @@
+command_id: 6A9.689.22D751|fc=1
+test_cases:
+- expected_values:
+    508_NUM_LINE_P_CTRL: 14092
+  response: 6890762D7510000370C

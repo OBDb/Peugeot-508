@@ -1,0 +1,14 @@
+command_id: 6A8.688.22D43B|fc=1,din=C0
+test_cases:
+- expected_values:
+    508_OIL_P_REGULATION: 320.3
+  response: 6880562D43B0C83
+- expected_values:
+    508_OIL_P_REGULATION: 435
+  response: 6880562D43B10FE
+- expected_values:
+    508_OIL_P_REGULATION: 435.5
+  response: 6880562D43B1103
+- expected_values:
+    508_OIL_P_REGULATION: 672.2
+  response: 6880562D43B1A42

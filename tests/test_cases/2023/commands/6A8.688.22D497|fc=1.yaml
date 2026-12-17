@@ -1,0 +1,11 @@
+command_id: 6A8.688.22D497|fc=1
+test_cases:
+- expected_values:
+    508_BAT_CURRENT: 0.10742
+  response: 6880762D4970000006E
+- expected_values:
+    508_BAT_CURRENT: 0.51758
+  response: 6880762D49700000212
+- expected_values:
+    508_BAT_CURRENT: 0.74414
+  response: 6880762D497000002FA

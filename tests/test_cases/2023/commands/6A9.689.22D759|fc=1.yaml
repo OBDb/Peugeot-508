@@ -1,0 +1,8 @@
+command_id: 6A9.689.22D759|fc=1
+test_cases:
+- expected_values:
+    508_NUM_ACTIVATIONS_C4: 139918
+  response: 6890762D7590002228E
+- expected_values:
+    508_NUM_ACTIVATIONS_C4: 140029
+  response: 6890762D759000222FD

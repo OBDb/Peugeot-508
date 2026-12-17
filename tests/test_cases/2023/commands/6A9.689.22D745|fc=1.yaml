@@ -1,0 +1,20 @@
+command_id: 6A9.689.22D745|fc=1
+test_cases:
+- expected_values:
+    508_NUM_ACTIVATIONS_B1: 31300
+  response: 6890762D74500007A44
+- expected_values:
+    508_NUM_ACTIVATIONS_B1: 31301
+  response: 6890762D74500007A45
+- expected_values:
+    508_NUM_ACTIVATIONS_B1: 31302
+  response: 6890762D74500007A46
+- expected_values:
+    508_NUM_ACTIVATIONS_B1: 31303
+  response: 6890762D74500007A47
+- expected_values:
+    508_NUM_ACTIVATIONS_B1: 31304
+  response: 6890762D74500007A48
+- expected_values:
+    508_NUM_ACTIVATIONS_B1: 31305
+  response: 6890762D74500007A49
