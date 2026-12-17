@@ -1,0 +1,5 @@
+command_id: 6A8.688.22D732|fc=1
+test_cases:
+- expected_values:
+    508_IDENTIFIER: 128
+  response: 6880462D73280

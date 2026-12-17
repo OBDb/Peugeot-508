@@ -1,0 +1,14 @@
+command_id: 6A9.689.22D553|fc=1
+test_cases:
+- expected_values:
+    508_ENG_OP_MODE: 1434
+  response: 6890562D5532CD0
+- expected_values:
+    508_ENG_OP_MODE: 1505
+  response: 6890562D5532F08
+- expected_values:
+    508_ENG_OP_MODE: 1887
+  response: 6890562D5533AF8
+- expected_values:
+    508_ENG_OP_MODE: 2679
+  response: 6890562D55353B8

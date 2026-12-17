@@ -1,0 +1,11 @@
+command_id: 6A9.689.22D554|fc=1
+test_cases:
+- expected_values:
+    508_REAL_ENG_TQ: -100
+  response: 6890562D55400B4
+- expected_values:
+    508_REAL_ENG_TQ: -100
+  response: 6890562D55400F8
+- expected_values:
+    508_REAL_ENG_TQ: -98
+  response: 6890562D5540100

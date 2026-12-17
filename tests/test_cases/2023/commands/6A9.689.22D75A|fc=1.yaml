@@ -1,0 +1,5 @@
+command_id: 6A9.689.22D75A|fc=1
+test_cases:
+- expected_values:
+    508_NUM_ACTIVATIONS_B2: 13585
+  response: 6890762D75A00003511

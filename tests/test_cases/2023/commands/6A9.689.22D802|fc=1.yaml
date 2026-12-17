@@ -1,0 +1,8 @@
+command_id: 6A9.689.22D802|fc=1
+test_cases:
+- expected_values:
+    508_ODO_6A9: 20603
+  response: 6890662D80200507B
+- expected_values:
+    508_ODO_6A9: 20623
+  response: 6890662D80200508F

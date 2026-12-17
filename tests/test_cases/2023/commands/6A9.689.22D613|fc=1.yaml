@@ -1,0 +1,14 @@
+command_id: 6A9.689.22D613|fc=1
+test_cases:
+- expected_values:
+    508_MEAS_CURRENT_P_C2: 640
+  response: 6890462D61340
+- expected_values:
+    508_MEAS_CURRENT_P_C2: 650
+  response: 6890462D61341
+- expected_values:
+    508_MEAS_CURRENT_P_C2: 660
+  response: 6890462D61342
+- expected_values:
+    508_MEAS_CURRENT_P_C2: 670
+  response: 6890462D61343

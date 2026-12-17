@@ -1,0 +1,14 @@
+command_id: 6A8.688.22D47D|fc=1
+test_cases:
+- expected_values:
+    508_OIL_T: 37.65999
+  response: 6880562D47D0C24
+- expected_values:
+    508_OIL_T: 59.95999
+  response: 6880562D47D0D03
+- expected_values:
+    508_OIL_T: 85.15999
+  response: 6880562D47D0DFF
+- expected_values:
+    508_OIL_T: 87.95999
+  response: 6880562D47D0E1B

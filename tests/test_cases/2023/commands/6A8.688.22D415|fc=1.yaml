@@ -1,0 +1,11 @@
+command_id: 6A8.688.22D415|fc=1
+test_cases:
+- expected_values:
+    508_ECT_6A8: 72.15999
+  response: 6880562D4150D7D
+- expected_values:
+    508_ECT_6A8: 83.35999
+  response: 6880562D4150DED
+- expected_values:
+    508_ECT_6A8: 86.75999
+  response: 6880562D4150E0F

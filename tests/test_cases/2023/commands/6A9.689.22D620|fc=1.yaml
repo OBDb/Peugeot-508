@@ -1,0 +1,11 @@
+command_id: 6A9.689.22D620|fc=1
+test_cases:
+- expected_values:
+    508_CTRL_CURRENT_P_C4: 100
+  response: 6890462D6200A
+- expected_values:
+    508_CTRL_CURRENT_P_C4: 500
+  response: 6890462D62032
+- expected_values:
+    508_CTRL_CURRENT_P_C4: 510
+  response: 6890462D62033

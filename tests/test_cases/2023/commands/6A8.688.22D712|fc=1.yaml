@@ -1,0 +1,5 @@
+command_id: 6A8.688.22D712|fc=1
+test_cases:
+- expected_values:
+    508_SET_V_REVERSIBLE_GEN: 10.6
+  response: 6880462D71200

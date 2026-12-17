@@ -1,0 +1,8 @@
+command_id: 6A9.689.22D501|fc=1
+test_cases:
+- expected_values:
+    508_ENGAGED_GEAR_6A9: 10
+  response: 6890462D5010A
+- expected_values:
+    508_ENGAGED_GEAR_6A9: 11
+  response: 6890462D5010B

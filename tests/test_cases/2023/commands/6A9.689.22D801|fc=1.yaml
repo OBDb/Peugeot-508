@@ -1,0 +1,14 @@
+command_id: 6A9.689.22D801|fc=1
+test_cases:
+- expected_values:
+    508_VEH_HOUR_METER: 4998697.5
+  response: 6890762D80102FABD9F
+- expected_values:
+    508_VEH_HOUR_METER: 4999142.8
+  response: 6890762D80102FACF04
+- expected_values:
+    508_VEH_HOUR_METER: 4999346.5
+  response: 6890762D80102FAD6F9
+- expected_values:
+    508_VEH_HOUR_METER: 4999408
+  response: 6890762D80102FAD960

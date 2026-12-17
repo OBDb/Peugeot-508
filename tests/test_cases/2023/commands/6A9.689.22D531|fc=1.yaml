@@ -1,0 +1,14 @@
+command_id: 6A9.689.22D531|fc=1
+test_cases:
+- expected_values:
+    508_RL_WHL_SPD: 73.81
+  response: 6890562D5311CD5
+- expected_values:
+    508_RL_WHL_SPD: 104.84
+  response: 6890562D53128F4
+- expected_values:
+    508_RL_WHL_SPD: 128.2
+  response: 6890562D5313214
+- expected_values:
+    508_RL_WHL_SPD: 148.77
+  response: 6890562D5313A1D

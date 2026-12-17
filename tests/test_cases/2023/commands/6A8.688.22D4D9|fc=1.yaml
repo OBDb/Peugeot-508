@@ -1,0 +1,11 @@
+command_id: 6A8.688.22D4D9|fc=1
+test_cases:
+- expected_values:
+    508_TURBOCHARGER_P_MEAS: 12040
+  response: 6880562D4D92F08
+- expected_values:
+    508_TURBOCHARGER_P_MEAS: 13025
+  response: 6880562D4D932E1
+- expected_values:
+    508_TURBOCHARGER_P_MEAS: 16583
+  response: 6880562D4D940C7

@@ -1,0 +1,20 @@
+command_id: 6A9.689.22D75B|fc=1
+test_cases:
+- expected_values:
+    508_NUM_ACTIVATIONS_GEAR_7: 12835
+  response: 6890762D75B00003223
+- expected_values:
+    508_NUM_ACTIVATIONS_GEAR_7: 12836
+  response: 6890762D75B00003224
+- expected_values:
+    508_NUM_ACTIVATIONS_GEAR_7: 12837
+  response: 6890762D75B00003225
+- expected_values:
+    508_NUM_ACTIVATIONS_GEAR_7: 12840
+  response: 6890762D75B00003228
+- expected_values:
+    508_NUM_ACTIVATIONS_GEAR_7: 12841
+  response: 6890762D75B00003229
+- expected_values:
+    508_NUM_ACTIVATIONS_GEAR_7: 12842
+  response: 6890762D75B0000322A

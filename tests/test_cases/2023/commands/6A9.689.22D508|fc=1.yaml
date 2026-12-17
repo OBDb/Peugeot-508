@@ -1,0 +1,5 @@
+command_id: 6A9.689.22D508|fc=1
+test_cases:
+- expected_values:
+    508_AUTOMATIC_TRANS_TQ: -98
+  response: 6890562D50801FE

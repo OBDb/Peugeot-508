@@ -1,0 +1,14 @@
+command_id: 6A8.688.22D406|fc=1
+test_cases:
+- expected_values:
+    508_ACCEL_PEDAL_SIG_2_V: 0.1756
+  response: 6880562D406036E
+- expected_values:
+    508_ACCEL_PEDAL_SIG_2_V: 0.2
+  response: 6880562D40603E8
+- expected_values:
+    508_ACCEL_PEDAL_SIG_2_V: 0.7714
+  response: 6880562D4060F11
+- expected_values:
+    508_ACCEL_PEDAL_SIG_2_V: 0.8544
+  response: 6880562D40610B0

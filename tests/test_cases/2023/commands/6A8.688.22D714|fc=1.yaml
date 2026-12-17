@@ -1,0 +1,8 @@
+command_id: 6A8.688.22D714|fc=1
+test_cases:
+- expected_values:
+    508_GEN_MODE: 3750
+  response: 6880462D71432
+- expected_values:
+    508_GEN_MODE: 7050
+  response: 6880462D7145E

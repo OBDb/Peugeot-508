@@ -1,0 +1,14 @@
+command_id: 6A8.688.22D464|fc=1,din=C0
+test_cases:
+- expected_values:
+    508_OIL_P_REFERENCE: 2.874
+  response: 6880562D4640B3A
+- expected_values:
+    508_OIL_P_REFERENCE: 3.078
+  response: 6880562D4640C06
+- expected_values:
+    508_OIL_P_REFERENCE: 4.056
+  response: 6880562D4640FD8
+- expected_values:
+    508_OIL_P_REFERENCE: 4.126
+  response: 6880562D464101E

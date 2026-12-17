@@ -1,0 +1,5 @@
+command_id: 6A9.689.22D74E|fc=1
+test_cases:
+- expected_values:
+    508_NUM_GEAR_ENGAGEMENTS_N: 6860
+  response: 6890762D74E00001ACC

@@ -1,0 +1,5 @@
+command_id: 6A9.689.22D748|fc=1
+test_cases:
+- expected_values:
+    508_NUM_GEAR_ENGAGEMENTS_2: 23983
+  response: 6890762D74800005DAF

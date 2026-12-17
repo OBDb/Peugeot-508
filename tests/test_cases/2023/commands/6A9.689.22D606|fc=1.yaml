@@ -1,0 +1,26 @@
+command_id: 6A9.689.22D606|fc=1
+test_cases:
+- expected_values:
+    508_SLT_LINE_P_VARIATION: 390
+  response: 6890462D60627
+- expected_values:
+    508_SLT_LINE_P_VARIATION: 400
+  response: 6890462D60628
+- expected_values:
+    508_SLT_LINE_P_VARIATION: 420
+  response: 6890462D6062A
+- expected_values:
+    508_SLT_LINE_P_VARIATION: 440
+  response: 6890462D6062C
+- expected_values:
+    508_SLT_LINE_P_VARIATION: 490
+  response: 6890462D60631
+- expected_values:
+    508_SLT_LINE_P_VARIATION: 500
+  response: 6890462D60632
+- expected_values:
+    508_SLT_LINE_P_VARIATION: 550
+  response: 6890462D60637
+- expected_values:
+    508_SLT_LINE_P_VARIATION: 630
+  response: 6890462D6063F

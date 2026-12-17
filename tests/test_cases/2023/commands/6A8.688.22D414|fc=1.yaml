@@ -1,0 +1,14 @@
+command_id: 6A8.688.22D414|fc=1
+test_cases:
+- expected_values:
+    508_AAT_6A8: 3
+  response: 6880562D4140003
+- expected_values:
+    508_AAT_6A8: 4
+  response: 6880562D4140004
+- expected_values:
+    508_AAT_6A8: 5
+  response: 6880562D4140005
+- expected_values:
+    508_AAT_6A8: 6
+  response: 6880562D4140006

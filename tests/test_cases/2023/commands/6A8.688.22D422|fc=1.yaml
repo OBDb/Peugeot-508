@@ -1,0 +1,17 @@
+command_id: 6A8.688.22D422|fc=1
+test_cases:
+- expected_values:
+    508_ENG_CTRL_COMPUTER_V: 14.18
+  response: 6880562D422058A
+- expected_values:
+    508_ENG_CTRL_COMPUTER_V: 14.2
+  response: 6880562D422058C
+- expected_values:
+    508_ENG_CTRL_COMPUTER_V: 14.24
+  response: 6880562D4220590
+- expected_values:
+    508_ENG_CTRL_COMPUTER_V: 14.26
+  response: 6880562D4220592
+- expected_values:
+    508_ENG_CTRL_COMPUTER_V: 14.3
+  response: 6880562D4220596

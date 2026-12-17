@@ -1,0 +1,14 @@
+command_id: 6A9.689.22D652|fc=1
+test_cases:
+- expected_values:
+    508_AUTOMATIC_TRANS_OUTPUT: 1998
+  response: 6890562D65207CE
+- expected_values:
+    508_AUTOMATIC_TRANS_OUTPUT: 3583
+  response: 6890562D6520DFF
+- expected_values:
+    508_AUTOMATIC_TRANS_OUTPUT: 3595
+  response: 6890562D6520E0B
+- expected_values:
+    508_AUTOMATIC_TRANS_OUTPUT: 4033
+  response: 6890562D6520FC1
